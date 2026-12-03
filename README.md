@@ -1,5 +1,5 @@
 
-# Food Ninja
+# Brilliant Food
 
 A responsive recipe website built with HTML, vanilla JavaScript, and Tailwind CSS. The project showcases recipe cards, custom theme colors, responsive layouts, and a mobile navigation menu.
 
@@ -31,8 +31,8 @@ A responsive recipe website built with HTML, vanilla JavaScript, and Tailwind CS
 Clone the repository and install the project dependencies:
 
 ```bash
-git clone https://github.com/Omoniyiv/ninja_food.git
-cd ninja_food
+git clone https://github.com/Omoniyiv/Brilliant_food.git
+cd Brilliant_food
 npm install
 ```
 
@@ -71,7 +71,7 @@ npx @tailwindcss/cli -i ./src/styles.css -o ./public/output.css
 ## Project Structure
 
 ```text
-ninja_food/
+Brilliant_food/
 ├── public/
 │   ├── img/
 │   │   ├── curry.jpg
